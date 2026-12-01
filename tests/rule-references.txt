@@ -598,6 +598,7 @@ https://docs.microsoft.com/en-us/powershell/module/netsecurity/set-netfirewallpr
 https://docs.microsoft.com/en-us/powershell/module/nettcpip/test-netconnection?view=windowsserver2022-ps
 https://docs.microsoft.com/en-us/powershell/module/pki/export-pfxcertificate
 https://docs.microsoft.com/en-us/powershell/module/pki/import-certificate?view=windowsserver2022-ps
+https://docs.microsoft.com/en-us/powershell/module/powershellwebaccess/install-pswawebapplication
 https://docs.microsoft.com/en-us/powershell/module/storage/get-storagediagnosticinfo
 https://docs.microsoft.com/en-us/powershell/module/storage/mount-diskimage?view=windowsserver2022-ps
 https://docs.microsoft.com/en-us/previous-versions/windows/desktop/ms766431(v=vs.85)
@@ -2068,6 +2069,7 @@ https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-serve
 https://learn.microsoft.com/en-us/sql/odbc/odbcconf-exe?view=sql-server-ver16
 https://learn.microsoft.com/en-us/sql/relational-databases/system-stored-procedures/sp-procoption-transact-sql?view=sql-server-ver16
 https://learn.microsoft.com/en-us/sql/t-sql/statements/drop-server-audit-transact-sql?view=sql-server-ver16
+https://learn.microsoft.com/en-us/sysinternals/downloads/autoruns
 https://learn.microsoft.com/en-us/sysinternals/downloads/livekd
 https://learn.microsoft.com/en-us/sysinternals/downloads/procdump
 https://learn.microsoft.com/en-us/sysinternals/downloads/process-explorer
@@ -2099,6 +2101,7 @@ https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/reagentc-
 https://learn.microsoft.com/en-us/windows-server/administration/openssh/openssh_install_firstuse
 https://learn.microsoft.com/en-us/windows-server/administration/openssh/openssh_install_firstuse?tabs=powershell
 https://learn.microsoft.com/en-us/windows-server/administration/server-core/server-core-sconfig#powershell-is-the-default-shell-on-server-core
+https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/assoc
 https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/certutil
 https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/chcp
 https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/clip
@@ -2171,6 +2174,7 @@ https://learn.microsoft.com/en-us/windows/win32/api/wincred/nf-wincred-creduipro
 https://learn.microsoft.com/en-us/windows/win32/api/winevt/
 https://learn.microsoft.com/en-us/windows/win32/appxpkg/troubleshooting
 https://learn.microsoft.com/en-us/windows/win32/cimwin32prov/delete-method-in-class-win32-service
+https://learn.microsoft.com/en-us/windows/win32/etw/configuring-and-starting-an-autologger-session
 https://learn.microsoft.com/en-us/windows/win32/eventlog/eventlog-key
 https://learn.microsoft.com/en-us/windows/win32/intl/code-page-identifiers
 https://learn.microsoft.com/en-us/windows/win32/msi/event-logging
@@ -3514,6 +3518,7 @@ https://www.advanced-ip-scanner.com/
 https://www.advanced-port-scanner.com/
 https://www.advintel.io/post/secret-backdoor-behind-conti-ransomware-operation-introducing-atera-agent
 https://www.agnosticdev.com/content/how-diagnose-app-transport-security-issues-using-nscurl-and-openssl
+https://www.aikido.dev/blog/shai-hulud-strikes-again-hitting-zapier-ensdomains
 https://www.alienvault.com/blogs/security-essentials/dynamic-dns-security-and-potential-threats
 https://www.ammyy.com/en/admin_features.html
 https://www.ampliasecurity.com/research/windows-credentials-editor/
@@ -3627,6 +3632,7 @@ https://www.cybereason.com/blog/rundll32-the-infamous-proxy-for-executing-malici
 https://www.cybereason.com/blog/sliver-c2-leveraged-by-many-threat-actors
 https://www.cybereason.com/blog/threat-analysis-report-bumblebee-loader-the-high-road-to-enterprise-domain-control
 https://www.cybereason.com/blog/threat-analysis-report-lockbit-2.0-all-paths-lead-to-ransom
+https://www.cybertriage.com/artifact/terminalservices_remoteconnectionmanager_log/
 https://www.cybrary.it/blog/0p3n/linux-commands-used-attackers/
 https://www.d7xtech.com/free-software/runx/
 https://www.darkoperator.com/blog/2018/10/5/operating-offensively-against-sysmon
@@ -3733,6 +3739,7 @@ https://www.gorillastack.com/blog/real-time-events/important-aws-cloudtrail-secu
 https://www.gov.pl/attachment/ee91f24d-3e67-436d-aa50-7fa56acf789d
 https://www.gpg4win.de/documentation.html
 https://www.gradenegger.eu/en/details-of-the-event-with-id-53-of-the-source-microsoft-windows-certificationauthority/
+https://www.group-ib.com/blog/apt41-world-tour-2021/
 https://www.group-ib.com/blog/hunting-for-ttps-with-prefetch-files/
 https://www.gteltsc.vn/blog/canh-bao-chien-dich-tan-cong-su-dung-lo-hong-zero-day-tren-microsoft-exchange-server-12714.html
 https://www.guidepointsecurity.com/blog/tunnel-vision-cloudflared-abused-in-the-wild/
@@ -3752,6 +3759,7 @@ https://www.huntress.com/blog/confluence-to-cerber-exploitation-of-cve-2023-2251
 https://www.huntress.com/blog/critical-vulnerabilities-in-papercut-print-management-software
 https://www.huntress.com/blog/curling-for-data-a-dive-into-a-threat-actors-malicious-ttps
 https://www.huntress.com/blog/moveit-transfer-critical-vulnerability-rapid-response
+https://www.huntress.com/blog/silencing-the-edr-silencers
 https://www.huntress.com/blog/slashandgrab-screen-connect-post-exploitation-in-the-wild-cve-2024-1709-cve-2024-1708
 https://www.huntress.com/blog/the-unwanted-guest
 https://www.huntress.com/blog/threat-advisory-oh-no-cleo-cleo-software-actively-being-exploited-in-the-wild
@@ -3808,6 +3816,7 @@ https://www.justice.gov/file/1080281/download
 https://www.justice.gov/usao-cdca/divisions/national-security-division/qakbot-resources
 https://www.kaspersky.com/blog/lazarus-vhd-ransomware/36559/
 https://www.kernel.org/doc/html/v5.0/trace/kprobetrace.html
+https://www.kroll.com/en/insights/publications/cyber/cactus-ransomware-prickly-new-variant-evades-detection
 https://www.kroll.com/en/insights/publications/cyber/microsoft-teams-used-as-initial-access-for-darkgate-malware
 https://www.kroll.com/en/insights/publications/cyber/new-m365-business-email-compromise-attacks-with-rclone
 https://www.lexjansen.com/sesug/1993/SESUG93035.pdf
@@ -4007,6 +4016,7 @@ https://www.sans.org/cyber-security-summit/archives
 https://www.sans.org/cyber-security-summit/archives/file/summit-archive-1492186586.pdf
 https://www.sans.org/webcasts/119395
 https://www.sans.org/webcasts/tech-tuesday-workshop-cobalt-strike-detection-log-analysis-119395
+https://www.scpx.com.au/2025/11/16/decades-old-finger-protocol-abused-in-clickfix-malware-attacks/
 https://www.scythe.io/library/threat-emulation-qakbot
 https://www.secuinfra.com/en/techtalk/hide-your-hypervisor-analysis-of-esxiargs-ransomware/
 https://www.secura.com/blog/zero-logon
